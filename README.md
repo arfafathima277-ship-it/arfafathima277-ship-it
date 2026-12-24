@@ -1,7 +1,7 @@
 # Hi, I'm Arfa Fathima 👋
  
 **Cloud Support Engineer | Cloud & DevOps** based in Bengaluru, India.
-I have 2 years of experience in production incident management, root cause analysis and SLA-driven support, and I'm building hands-on skills in AWS, Docker, Kubernetes, Terraform and CI/CD.
+I have 2+ years of experience in production incident management, root cause analysis and SLA-driven support, and I'm building hands-on skills in AWS, Docker, Kubernetes, Terraform and CI/CD.
  
 🟢 **Open to work:** Cloud Support Engineer, Cloud Engineer and DevOps Engineer roles.
  
